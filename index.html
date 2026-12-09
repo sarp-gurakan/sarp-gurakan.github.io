@@ -12,11 +12,17 @@
       header h1 { font-size: 36px; }
       section h2 { font-size: 28px; margin-top: 10px; }
 
+      /* CV-style education entries */
+      .cv-entry { margin-bottom: 24px; }
+      .cv-header { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; }
+      .cv-dates { color: #777; font-size: 17px; white-space: nowrap; }
+      .cv-degree { margin-top: 2px; }
+      .cv-thesis { font-size: 17px; color: #555; margin-top: 2px; }
+
       /* Wider layout on desktop screens */
       @media (min-width: 961px) {
         div.wrapper { width: 94%; max-width: 1600px; margin: 0 auto; }
         header { width: 340px; }
-        footer { width: 340px; }
         section { float: none; width: auto; margin-left: 380px; padding-bottom: 50px; }
       }
     </style>
@@ -29,7 +35,8 @@
       </header>
 
       <section>
-        <p>Hello, this is Sarp Gurakan! I am a researcher in MIT's Initiative on Technology and Self, hosted by the Science, Technology, and Society department. My research examines the human experience in the age of AI. Previously, I was head researcher to Prof. Sherry Turkle in authoring the book, <em>Artificial Intimacy: Who We Become When We Talk to Machines</em>. I hold a master's degree in science and technology studies from University College London and a bachelor's degree in computer science and philosophy from Harvard University. My work has been published by the Berkman Klein Center, the Association for Computing Machinery, and the UK Research and Innovation Responsible AI program. Before joining academia, I worked as a product manager at Microsoft.</p>
+        <h2>Welcome</h2>
+        <p>Hello, this is Sarp Gurakan! I am a researcher in MIT's <em>Initiative on Technology and Self</em>, hosted by the science, technology, and society department. My research examines the human experience in the age of AI. Previously, I was head researcher to Prof. Sherry Turkle in authoring the book, <em>Artificial Intimacy: Who We Become When We Talk to Machines</em>. I hold a master's degree in science and technology studies from University College London and a bachelor's degree in computer science and philosophy from Harvard University. My work has been published by the Berkman Klein Center, the Association for Computing Machinery, and the UK Research and Innovation Responsible AI program. Before joining academia, I worked as a product manager at Microsoft.</p>
 
         <h2>Recent news</h2>
         <ul>
@@ -43,12 +50,22 @@
         </ul>
 
         <h2>Education</h2>
-        <ul>
-          <li><strong>University College London (UCL)</strong>, MSc Science, Technology and Society, with distinction (2023–2024)<br>
-            Thesis: <em>Moments You Care About: Instagram's Feed, Algorithmic Discipline, and Commercial Selves</em></li>
-          <li><strong>Harvard University</strong>, BA Computer Science and Philosophy, cum laude (2015–2019)<br>
-            Thesis: <em>What Went Wrong: Design Oriented Response to Techno-Pessimism in Social Media</em></li>
-        </ul>
+        <div class="cv-entry">
+          <div class="cv-header">
+            <strong>University College London (UCL)</strong>
+            <span class="cv-dates">2023–2024</span>
+          </div>
+          <div class="cv-degree">MSc Science, Technology and Society, with distinction</div>
+          <div class="cv-thesis">Thesis: <em>Moments You Care About: Instagram's Feed, Algorithmic Discipline, and Commercial Selves</em></div>
+        </div>
+        <div class="cv-entry">
+          <div class="cv-header">
+            <strong>Harvard University</strong>
+            <span class="cv-dates">2015–2019</span>
+          </div>
+          <div class="cv-degree">BA Computer Science and Philosophy, cum laude</div>
+          <div class="cv-thesis">Thesis: <em>What Went Wrong: Design Oriented Response to Techno-Pessimism in Social Media</em></div>
+        </div>
 
         <h2>Contact</h2>
         <ul>
@@ -57,10 +74,6 @@
           <li>Google Scholar: <a href="https://scholar.google.com/citations?user=I1rOEb4AAAAJ&hl=en&oi=sra">Google Scholar profile</a></li>
         </ul>
       </section>
-
-      <footer>
-        <p>Sarp Gurakan</p>
-      </footer>
     </div>
   </body>
 </html>
